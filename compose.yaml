@@ -1,0 +1,9 @@
+services:
+  apache:
+    image: httpd:2.4
+    ports:
+      - "${PORT:-8080}:80"
+    volumes:
+      - ./htdocs:/usr/local/apache2/htdocs:ro
+      - ./infra/conf/httpd.conf:/usr/local/apache2/conf/httpd.conf:ro
+      - ./infra/conf/extra/ssi.conf:/usr/local/apache2/conf/extra/ssi.conf:ro

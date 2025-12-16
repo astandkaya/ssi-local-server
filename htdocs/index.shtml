@@ -1,0 +1,7 @@
+<html>
+  <body>
+    <!--#include virtual="/header.shtml" -->
+    <p>Now: <!--#echo var="DATE_LOCAL" --></p>
+    <!--#include virtual="/footer.shtml" -->
+  </body>
+</html>
